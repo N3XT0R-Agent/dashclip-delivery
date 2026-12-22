@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feature>
+  <change type="changed">**Maintenance**: Updated log viewing and code formatting dependencies to their
+latest compatible releases.</change>
+  <change type="security">**Markdown rendering**: Updated the renderer to resolve a published security
+advisory.</change>
+</feature>
